@@ -1748,6 +1748,11 @@
 <td>Open DevTools → Network → look for <code>/apps/parts-diagram/*</code> errors. Share the error code with <a href="../support/">support</a></td>
 </tr>
 <tr>
+<td>Network shows <code>404</code> on <code>/apps/parts-diagram/api/storefront/*</code></td>
+<td>The store's app proxy URL is not <code>/apps/parts-diagram</code> (renamed in Settings → Apps, or Shopify assigned another path such as <code>/apps/parts-diagram-2</code>)</td>
+<td>In the theme editor, open the block's <strong>Advanced → App proxy path</strong> and enter the store's proxy path</td>
+</tr>
+<tr>
 <td><code>&lt;noscript&gt;</code> message visible</td>
 <td>JavaScript disabled in the browser</td>
 <td>Tell the shopper to enable JS — fundamental requirement</td>
